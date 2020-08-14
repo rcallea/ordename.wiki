@@ -1,5 +1,5 @@
 #### Modelo conceptual
-* [Modelo conceptual Juan Pablo](Modelo-conceptual-Juan-Pablo)
+* Modelo conceptual Juan Pablo
 * Modelo conceptual Ricardo
 * Modelo conceptual unificado
 ----------
